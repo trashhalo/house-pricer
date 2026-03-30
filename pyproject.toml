@@ -1,0 +1,11 @@
+[project]
+name = "house-pricer"
+version = "0.1.0"
+description = "Your model knows when it's wrong — confidence filtering with Mixture Density Networks"
+requires-python = ">=3.13"
+dependencies = [
+    "pandas>=2.3.3",
+    "torch>=2.6.0",
+    "weave>=0.52.22",
+    "scikit-learn>=1.6.0",
+]
